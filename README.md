@@ -15,3 +15,5 @@ Le spiegazioni della struttura del repository e di come contribuire al progetto 
 - [x] Script SQL per creare le tabelle
 - [ ] Documentare le scelte di progettazione
 - [ ] Scrivere CONTRIBUTING.md
+
+- Git Diagram: https://gitdiagram.com/axgrimandi/gare
